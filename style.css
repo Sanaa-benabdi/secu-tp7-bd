@@ -1,0 +1,65 @@
+/* TP7 : feuille de style demandée pour l'application principale. */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 35px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+.container {
+    width: min(900px, 100%);
+    margin: 35px auto;
+    padding: 20px 24px;
+    background: #fff;
+}
+
+h1 { margin: 0 0 24px; font-size: 26px; font-weight: 600; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+
+th {
+    padding: 10px 12px;
+    color: #fff;
+    background: #0784b5;
+    text-align: center;
+}
+
+td { padding: 9px 12px; border: 1px solid #ddd; }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody td:first-child, tbody td:last-child { text-align: center; }
+tfoot td { background: #eee; border-color: #ddd; font-size: 13px; }
+tfoot .total { text-align: right; }
+.empty { padding: 18px; text-align: center; }
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 13px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.console { background: #b28a00; }
+.delete { background: #e00000; }
+.update { background: #222; }
+.add { background: #00a928; }
+.button:hover { filter: brightness(.9); }
+
+@media (max-width: 600px) {
+    .container { padding: 12px 4px; }
+    table { font-size: 12px; }
+    th, td { padding: 7px 5px; }
+    .actions { justify-content: flex-start; }
+}
